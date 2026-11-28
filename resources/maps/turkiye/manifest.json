@@ -1,5 +1,9 @@
 {
-  "categories": ["countries", "europe", "asia"],
+  "categories": [
+    "countries",
+    "europe",
+    "asia"
+  ],
   "display_name": "Türkiye",
   "id": "Turkiye",
   "map": {
@@ -20,156 +24,249 @@
   "name": "Turkiye",
   "nations": [
     {
-      "coordinates": [439, 212],
+      "coordinates": [
+        439,
+        212
+      ],
       "flag": "tr",
       "name": "Istanbul"
     },
     {
-      "coordinates": [150, 111],
+      "coordinates": [
+        150,
+        111
+      ],
       "flag": "tr",
       "name": "Edirne"
     },
     {
-      "coordinates": [132, 346],
+      "coordinates": [
+        132,
+        346
+      ],
       "flag": "tr",
       "name": "Çanakkale"
     },
     {
-      "coordinates": [449, 340],
+      "coordinates": [
+        449,
+        340
+      ],
       "flag": "tr",
       "name": "Bursa"
     },
     {
-      "coordinates": [308, 422],
+      "coordinates": [
+        308,
+        422
+      ],
       "flag": "tr",
       "name": "Balikesir"
     },
     {
-      "coordinates": [218, 611],
+      "coordinates": [
+        218,
+        611
+      ],
       "flag": "tr",
       "name": "Izmir"
     },
     {
-      "coordinates": [365, 796],
+      "coordinates": [
+        365,
+        796
+      ],
       "flag": "tr",
       "name": "Mugla"
     },
     {
-      "coordinates": [452, 710],
+      "coordinates": [
+        452,
+        710
+      ],
       "flag": "tr",
       "name": "Denizli"
     },
     {
-      "coordinates": [625, 559],
+      "coordinates": [
+        625,
+        559
+      ],
       "flag": "tr",
       "name": "Afyonkarahisar"
     },
     {
-      "coordinates": [623, 402],
+      "coordinates": [
+        623,
+        402
+      ],
       "flag": "tr",
       "name": "Eskisehir"
     },
     {
-      "coordinates": [646, 845],
+      "coordinates": [
+        646,
+        845
+      ],
       "flag": "tr",
       "name": "Antalya"
     },
     {
-      "coordinates": [858, 695],
+      "coordinates": [
+        858,
+        695
+      ],
       "flag": "tr",
       "name": "Konya"
     },
     {
-      "coordinates": [903, 378],
+      "coordinates": [
+        903,
+        378
+      ],
       "flag": "tr",
       "name": "Ankara"
     },
     {
-      "coordinates": [776, 145],
+      "coordinates": [
+        776,
+        145
+      ],
       "flag": "tr",
       "name": "Zonguldak"
     },
     {
-      "coordinates": [1013, 155],
+      "coordinates": [
+        1013,
+        155
+      ],
       "flag": "tr",
       "name": "Kastamonu"
     },
     {
-      "coordinates": [1317, 170],
+      "coordinates": [
+        1317,
+        170
+      ],
       "flag": "tr",
       "name": "Samsun"
     },
     {
-      "coordinates": [1399, 407],
+      "coordinates": [
+        1399,
+        407
+      ],
       "flag": "tr",
       "name": "Sivas"
     },
     {
-      "coordinates": [1216, 563],
+      "coordinates": [
+        1216,
+        563
+      ],
       "flag": "tr",
       "name": "Kayseri"
     },
     {
-      "coordinates": [1115, 858],
+      "coordinates": [
+        1115,
+        858
+      ],
       "flag": "tr",
       "name": "Mersin"
     },
     {
-      "coordinates": [1197, 829],
+      "coordinates": [
+        1197,
+        829
+      ],
       "flag": "tr",
       "name": "Adana"
     },
     {
-      "coordinates": [1297, 952],
+      "coordinates": [
+        1297,
+        952
+      ],
       "flag": "tr",
       "name": "Hatay"
     },
     {
-      "coordinates": [1443, 819],
+      "coordinates": [
+        1443,
+        819
+      ],
       "flag": "tr",
       "name": "Gaziantep"
     },
     {
-      "coordinates": [1553, 621],
+      "coordinates": [
+        1553,
+        621
+      ],
       "flag": "tr",
       "name": "Malatya"
     },
     {
-      "coordinates": [1722, 214],
+      "coordinates": [
+        1722,
+        214
+      ],
       "flag": "tr",
       "name": "Trabzon"
     },
     {
-      "coordinates": [1907, 383],
+      "coordinates": [
+        1907,
+        383
+      ],
       "flag": "tr",
       "name": "Erzurum"
     },
     {
-      "coordinates": [1783, 689],
+      "coordinates": [
+        1783,
+        689
+      ],
       "flag": "tr",
       "name": "Diyarbakir"
     },
     {
-      "coordinates": [1612, 805],
+      "coordinates": [
+        1612,
+        805
+      ],
       "flag": "tr",
       "name": "Sanliurfa"
     },
     {
-      "coordinates": [2158, 598],
+      "coordinates": [
+        2158,
+        598
+      ],
       "flag": "tr",
       "name": "Van"
     },
     {
-      "coordinates": [2125, 276],
+      "coordinates": [
+        2125,
+        276
+      ],
       "flag": "tr",
       "name": "Kars"
     },
     {
-      "coordinates": [2202, 741],
+      "coordinates": [
+        2202,
+        741
+      ],
       "flag": "tr",
       "name": "Hakkari"
     }
   ],
-  "themes": ["europe", "asia"],
+  "themes": [
+    "europe",
+    "asia"
+  ],
   "translation_key": "map.turkiye"
 }

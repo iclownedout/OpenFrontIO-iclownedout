@@ -1,5 +1,7 @@
 {
-  "categories": ["north_america"],
+  "categories": [
+    "north_america"
+  ],
   "custom_tribes": [
     "Abenaki Tribe",
     "Absentee Shawnee Tribe",
@@ -121,206 +123,329 @@
   "name": "Channel Islands",
   "nations": [
     {
-      "coordinates": [4040, 138],
+      "coordinates": [
+        4040,
+        138
+      ],
       "flag": "California",
       "name": "Huntington Beach"
     },
     {
-      "coordinates": [4177, 143],
+      "coordinates": [
+        4177,
+        143
+      ],
       "flag": "California",
       "name": "Newport Beach"
     },
     {
-      "coordinates": [4511, 162],
+      "coordinates": [
+        4511,
+        162
+      ],
       "flag": "California",
       "name": "Laguna Beach"
     },
     {
-      "coordinates": [4641, 220],
+      "coordinates": [
+        4641,
+        220
+      ],
       "flag": "California",
       "name": "San Clemente"
     },
     {
-      "coordinates": [4203, 1645],
+      "coordinates": [
+        4203,
+        1645
+      ],
       "flag": "California",
       "name": "San Clemente Island"
     },
     {
-      "coordinates": [3719, 738],
+      "coordinates": [
+        3719,
+        738
+      ],
       "flag": "California",
       "name": "Santa Catalina"
     },
     {
-      "coordinates": [2316, 1516],
+      "coordinates": [
+        2316,
+        1516
+      ],
       "flag": "California",
       "name": "San Nicolas"
     },
     {
-      "coordinates": [759, 1095],
+      "coordinates": [
+        759,
+        1095
+      ],
       "flag": "California",
       "name": "Santa Rosa"
     },
     {
-      "coordinates": [1180, 786],
+      "coordinates": [
+        1180,
+        786
+      ],
       "flag": "California",
       "name": "Santa Cruz"
     },
     {
-      "coordinates": [1676, 500],
+      "coordinates": [
+        1676,
+        500
+      ],
       "flag": "California",
       "name": "Anacapa Island"
     },
     {
-      "coordinates": [312, 1247],
+      "coordinates": [
+        312,
+        1247
+      ],
       "flag": "California",
       "name": "San Miguel"
     },
     {
-      "coordinates": [3652, 151],
+      "coordinates": [
+        3652,
+        151
+      ],
       "flag": "California",
       "name": "Long Beach"
     },
     {
-      "coordinates": [3554, 254],
+      "coordinates": [
+        3554,
+        254
+      ],
       "flag": "California",
       "name": "San Pedro"
     },
     {
-      "coordinates": [3360, 284],
+      "coordinates": [
+        3360,
+        284
+      ],
       "flag": "California",
       "name": "Torrance"
     },
     {
-      "coordinates": [3124, 10],
+      "coordinates": [
+        3124,
+        10
+      ],
       "flag": "California",
       "name": "Santa Monica"
     },
     {
-      "coordinates": [3129, 144],
+      "coordinates": [
+        3129,
+        144
+      ],
       "flag": "California",
       "name": "Beverly Hills"
     },
     {
-      "coordinates": [3314, 83],
+      "coordinates": [
+        3314,
+        83
+      ],
       "flag": "California",
       "name": "Inglewood"
     },
     {
-      "coordinates": [3579, 65],
+      "coordinates": [
+        3579,
+        65
+      ],
       "flag": "California",
       "name": "Compton"
     },
     {
-      "coordinates": [3424, 15],
+      "coordinates": [
+        3424,
+        15
+      ],
       "flag": "California",
       "name": "Los Angeles"
     },
     {
-      "coordinates": [4035, 18],
+      "coordinates": [
+        4035,
+        18
+      ],
       "flag": "California",
       "name": "Anaheim"
     },
     {
-      "coordinates": [4326, 95],
+      "coordinates": [
+        4326,
+        95
+      ],
       "flag": "California",
       "name": "Costa Mesa"
     },
     {
-      "coordinates": [4453, 73],
+      "coordinates": [
+        4453,
+        73
+      ],
       "flag": "California",
       "name": "Irvine"
     },
     {
-      "coordinates": [4215, 4],
+      "coordinates": [
+        4215,
+        4
+      ],
       "flag": "California",
       "name": "Santa Ana"
     },
     {
-      "coordinates": [3850, 13],
+      "coordinates": [
+        3850,
+        13
+      ],
       "flag": "California",
       "name": "Buena Park"
     },
     {
-      "coordinates": [3674, 18],
+      "coordinates": [
+        3674,
+        18
+      ],
       "flag": "California",
       "name": "Downey"
     },
     {
-      "coordinates": [3814, 80],
+      "coordinates": [
+        3814,
+        80
+      ],
       "flag": "California",
       "name": "Seal Beach"
     },
     {
-      "coordinates": [2559, 194],
+      "coordinates": [
+        2559,
+        194
+      ],
       "flag": "California",
       "name": "Malibu"
     },
     {
-      "coordinates": [2238, 128],
+      "coordinates": [
+        2238,
+        128
+      ],
       "flag": "California",
       "name": "Thousand Oaks"
     },
     {
-      "coordinates": [2508, 20],
+      "coordinates": [
+        2508,
+        20
+      ],
       "flag": "California",
       "name": "Simi Valley"
     },
     {
-      "coordinates": [1814, 285],
+      "coordinates": [
+        1814,
+        285
+      ],
       "flag": "California",
       "name": "Port Hueneme"
     },
     {
-      "coordinates": [1677, 159],
+      "coordinates": [
+        1677,
+        159
+      ],
       "flag": "California",
       "name": "Ventura"
     },
     {
-      "coordinates": [1878, 174],
+      "coordinates": [
+        1878,
+        174
+      ],
       "flag": "California",
       "name": "Oxnard"
     },
     {
-      "coordinates": [2017, 99],
+      "coordinates": [
+        2017,
+        99
+      ],
       "flag": "California",
       "name": "Camarillo"
     },
     {
-      "coordinates": [1553, 26],
+      "coordinates": [
+        1553,
+        26
+      ],
       "flag": "California",
       "name": "Ojai"
     },
     {
-      "coordinates": [1183, 152],
+      "coordinates": [
+        1183,
+        152
+      ],
       "flag": "California",
       "name": "Carpinteria"
     },
     {
-      "coordinates": [799, 313],
+      "coordinates": [
+        799,
+        313
+      ],
       "flag": "California",
       "name": "Santa Barbara"
     },
     {
-      "coordinates": [471, 450],
+      "coordinates": [
+        471,
+        450
+      ],
       "flag": "California",
       "name": "Goleta"
     },
     {
-      "coordinates": [63, 621],
+      "coordinates": [
+        63,
+        621
+      ],
       "flag": "California",
       "name": "Gaviota"
     },
     {
-      "coordinates": [89, 248],
+      "coordinates": [
+        89,
+        248
+      ],
       "flag": "California",
       "name": "Buellton"
     },
     {
-      "coordinates": [378, 66],
+      "coordinates": [
+        378,
+        66
+      ],
       "flag": "dk",
       "name": "Solvang"
     }
   ],
-  "themes": ["north_america", "western"],
+  "themes": [
+    "north_america",
+    "western"
+  ],
   "translation_key": "map.channelislands"
 }

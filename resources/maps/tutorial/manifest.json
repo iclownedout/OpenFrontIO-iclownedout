@@ -1,5 +1,7 @@
 {
-  "categories": ["fictional"],
+  "categories": [
+    "fictional"
+  ],
   "hidden": true,
   "id": "Tutorial",
   "map": {
@@ -20,12 +22,18 @@
   "name": "Tutorial",
   "nations": [
     {
-      "coordinates": [38, 49],
+      "coordinates": [
+        38,
+        49
+      ],
       "flag": "",
       "name": "Iron Kingdom"
     },
     {
-      "coordinates": [175, 84],
+      "coordinates": [
+        175,
+        84
+      ],
       "flag": "",
       "name": "Red Empire"
     }
